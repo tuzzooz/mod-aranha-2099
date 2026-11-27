@@ -1,55 +1,47 @@
 <div align="center">
-
-# SPIDER-PUNK 2099
-
-**MARVEL’S SPIDER-MAN REMASTERED · PC**
-
-Port experimental do traje Punk 2099 para o Traje Avançado do Peter.
-
-![Spider-Punk 2099 sobre um carro, com a viseira vermelha acesa](traje-em-acao.jpg)
-
+  <p><sub>ESTUDO DE PORT 3D / MARVEL’S SPIDER-MAN REMASTERED</sub></p>
+  <h1>SPIDER-PUNK 2099</h1>
+  <p>Um traje adaptado para o Peter, do Blender às ruas de Nova York.</p>
+  <p><a href="./spider-punk-2099-malha-adaptada.blend"><img src="https://img.shields.io/badge/BLENDER-ABRIR%20A%20MALHA-BF263C?style=for-the-badge&amp;labelColor=19171B" alt="Abrir a malha no Blender" /></a></p>
+  <img src="./traje-em-acao.jpg" alt="Spider-Punk 2099 em movimento sobre um carro, com a viseira acesa" width="100%" />
 </div>
 
-## O projeto
+---
 
-Começou como um estudo de port de personagem. O modelo original passou pelo Blender para se ajustar ao esqueleto do Peter, e o traje chegou ao menu e ao mundo aberto do Remastered. Este repositório registra o processo e as capturas para retomar o trabalho no futuro.
+## Em jogo
 
-## Arquivo para estudo
+O Punk 2099 ocupa o espaço do Traje Avançado do Peter no Remastered para PC. A jaqueta, as tachas e o desenho vermelho da viseira dão a identidade do traje. O desafio do port foi manter esses detalhes nas poses e na iluminação do jogo.
 
-[Baixar a malha adaptada no Blender](spider-punk-2099-malha-adaptada.blend)
-
-O arquivo contém a malha do Punk 2099 com duas camadas UV e os grupos de vértices que ajustamos na pose-base. Você pode inspecionar a geometria e os pesos no Blender. Ele é um export de estudo, sem armature, texturas, materiais ou arquivos extraídos do Remastered. Para animá-lo, é preciso fornecer e vincular um esqueleto compatível localmente.
-
-## Como o traje entrou no jogo
-
-- **Rig e animação.** Adaptei a malha e os pesos ao esqueleto do Peter. Revisei as pontas dos dedos e suavizei a transição entre braço e clavícula nas poses com os braços levantados.
-- **Viseira.** O desenho luminoso veio no mapa do Equip_01, mas a superfície visível usa o Equip_02. Usei as coordenadas UV para levar o desenho à peça certa e separei o material emissivo do tecido.
-- **Texturas.** Montei um atlas de cor de 4096 × 4096. A v6 corrige a conversão sRGB, eleva a textura inicial de 512 para 2048 pixels e usa um mapa de brilho separado no corpo.
-- **Integração.** Usei Blender, ALERT e DirectXTex para preparar os arquivos do Remastered. O protótipo foi empacotado como .stage para o Overstrike.
-
-## Galeria
-
-| Combate em Nova York | Viseira à noite |
+| Combate sob a linha elevada | Viseira à noite |
 | :---: | :---: |
-| ![Spider-Punk em combate sob a linha elevada](combate.jpg) | ![Spider-Punk no ar entre prédios, com a viseira iluminada](viseira-noturna.jpg) |
+| ![Spider-Punk em combate sob a linha elevada](./combate.jpg) | ![Spider-Punk no ar entre prédios, com a viseira iluminada](./viseira-noturna.jpg) |
 
-### Vistas no Blender
+## Bancada do Blender
 
-Renderizações de estúdio da malha revisada em pose-base. A vista frontal mostra a viseira com o mapa emissivo ligado para a prévia.
+Vistas de estúdio da malha revisada em pose-base. A imagem frontal mostra o mapa emissivo da viseira aplicado na prévia.
 
 | Frente | Costas |
 | :---: | :---: |
-| ![Vista frontal em três quartos no Blender](spider-punk-blender-frente.png) | ![Vista traseira em três quartos no Blender](spider-punk-blender-costas.png) |
+| ![Vista frontal em três quartos no Blender](./spider-punk-blender-frente.png) | ![Vista traseira em três quartos no Blender](./spider-punk-blender-costas.png) |
+
+O [arquivo para estudo](./spider-punk-2099-malha-adaptada.blend) inclui **44.472 vértices, duas camadas UV e os grupos de pesos revisados**. É um export da malha, sem esqueleto, texturas ou materiais. Para animar, vincule um rig compatível localmente.
+
+## Anatomia do port
+
+| Parte | O que foi feito |
+| :--- | :--- |
+| **Rig** | Adaptei os pesos ao esqueleto do Peter, corrigi a orientação das pontas dos dedos e suavizei a transição entre braço e clavícula com os braços levantados. |
+| **Viseira** | O desenho emissivo estava no mapa do `Equip_01`, enquanto a superfície visível usava o `Equip_02`. Usei as UVs da viseira para reaproveitar o desenho original e dei à peça um material emissivo próprio. |
+| **Texturas** | Montei um atlas de cor de 4096 × 4096. A v6 corrige a conversão sRGB, sobe de 512 para 2048 pixels o atlas disponível antes do streaming em alta resolução e dedica um mapa de brilho ao corpo. |
+| **Integração** | Usei Blender, ALERT e DirectXTex para preparar o protótipo e empacotá-lo como `.stage` para o Overstrike. |
 
 ## Estado do protótipo
 
-A v5 chegou ao jogo com o rig revisado, e os dedos responderam melhor no teste do jogador. A v6 melhorou a preparação das texturas e ainda precisa de uma comparação na mesma cena de metrô. A próxima revisão pode focar em closes, iluminação forte e poses extremas durante o balanço.
+A v5 chegou ao jogo com o rig revisado, e os dedos responderam melhor no teste do jogador. A v6 revisou os materiais e o carregamento de texturas. Ainda falta comparar a mesma cena do metrô e conferir o acabamento em closes, sob luz forte e em poses extremas durante o balanço.
 
 ## Créditos
 
-Projeto de fã para estudo. Modelo de origem publicado por **YE YE** no Sketchfab, onde os direitos são atribuídos a Disney, Marvel Games e NetEase. O arquivo Blender documenta a adaptação da malha, dos pesos e da pose-base. A ficha do Sketchfab exibe CC Attribution para o upload de origem e atribui os direitos aos titulares acima. Nenhuma licença adicional é concedida sobre a malha de terceiros.
+Projeto de fã para estudo. O modelo de origem foi publicado por **YE YE** no Sketchfab. A ficha exibe **CC Attribution** e atribui os direitos a Disney, Marvel Games e NetEase. O export documenta a adaptação da malha e dos pesos, sem conceder uma licença adicional sobre o modelo de terceiros.
 
-[Modelo de origem no Sketchfab](https://sketchfab.com/3d-models/spider-man-punk-2099-adcb949da04742419765158f91d73a1c) · [ALERT](https://github.com/Tkachov/ALERT) · [DirectXTex](https://github.com/microsoft/DirectXTex) · [Overstrike](https://github.com/Tkachov/Overstrike)
-
-
+[Modelo de origem](https://sketchfab.com/3d-models/spider-man-punk-2099-adcb949da04742419765158f91d73a1c) · [ALERT](https://github.com/Tkachov/ALERT) · [DirectXTex](https://github.com/microsoft/DirectXTex) · [Overstrike](https://github.com/Tkachov/Overstrike)
 
