@@ -33,6 +33,14 @@ O arquivo contém a malha do Punk 2099 com duas camadas UV e os grupos de vérti
 | :---: | :---: |
 | ![Spider-Punk em combate sob a linha elevada](combate.jpg) | ![Spider-Punk no ar entre prédios, com a viseira iluminada](viseira-noturna.jpg) |
 
+### Vistas no Blender
+
+Renderizações de estúdio da malha revisada em pose-base. A vista frontal mostra a viseira com o mapa emissivo ligado para a prévia.
+
+| Frente | Costas |
+| :---: | :---: |
+| ![Vista frontal em três quartos no Blender](spider-punk-blender-frente.png) | ![Vista traseira em três quartos no Blender](spider-punk-blender-costas.png) |
+
 ## Estado do protótipo
 
 A v5 chegou ao jogo com o rig revisado, e os dedos responderam melhor no teste do jogador. A v6 melhorou a preparação das texturas e ainda precisa de uma comparação na mesma cena de metrô. A próxima revisão pode focar em closes, iluminação forte e poses extremas durante o balanço.
@@ -42,5 +50,6 @@ A v5 chegou ao jogo com o rig revisado, e os dedos responderam melhor no teste d
 Projeto de fã para estudo. Modelo de origem publicado por **YE YE** no Sketchfab, onde os direitos são atribuídos a Disney, Marvel Games e NetEase. O arquivo Blender documenta a adaptação da malha, dos pesos e da pose-base. A ficha do Sketchfab exibe CC Attribution para o upload de origem e atribui os direitos aos titulares acima. Nenhuma licença adicional é concedida sobre a malha de terceiros.
 
 [Modelo de origem no Sketchfab](https://sketchfab.com/3d-models/spider-man-punk-2099-adcb949da04742419765158f91d73a1c) · [ALERT](https://github.com/Tkachov/ALERT) · [DirectXTex](https://github.com/microsoft/DirectXTex) · [Overstrike](https://github.com/Tkachov/Overstrike)
+
 
 
