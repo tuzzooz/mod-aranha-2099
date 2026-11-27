@@ -16,6 +16,10 @@ O Punk 2099 ocupa o espaço do Traje Avançado do Peter no Remastered para PC. A
 | :---: | :---: |
 | ![Spider-Punk em combate sob a linha elevada](./combate.jpg) | ![Spider-Punk no ar entre prédios, com a viseira iluminada](./viseira-noturna.jpg) |
 
+### Cutscene no metrô
+
+![Spider-Punk 2099 no metrô, ao lado de um passageiro lendo o Clarim Diário](./cutscene-metro.jpg)
+
 ## Bancada do Blender
 
 Vistas de estúdio da malha revisada em pose-base. A imagem frontal mostra o mapa emissivo da viseira aplicado na prévia.
@@ -44,4 +48,3 @@ A v5 chegou ao jogo com o rig revisado, e os dedos responderam melhor no teste d
 Projeto de fã para estudo. O modelo de origem foi publicado por **YE YE** no Sketchfab. A ficha exibe **CC Attribution** e atribui os direitos a Disney, Marvel Games e NetEase. O export documenta a adaptação da malha e dos pesos, sem conceder uma licença adicional sobre o modelo de terceiros.
 
 [Modelo de origem](https://sketchfab.com/3d-models/spider-man-punk-2099-adcb949da04742419765158f91d73a1c) · [ALERT](https://github.com/Tkachov/ALERT) · [DirectXTex](https://github.com/microsoft/DirectXTex) · [Overstrike](https://github.com/Tkachov/Overstrike)
-
