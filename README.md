@@ -12,13 +12,23 @@
 
 O Punk 2099 ocupa o espaço do Traje Avançado do Peter no Remastered para PC. A jaqueta, as tachas e o desenho vermelho da viseira dão a identidade do traje. O desafio do port foi manter esses detalhes nas poses e na iluminação do jogo.
 
-| Combate sob a linha elevada | Viseira à noite |
-| :---: | :---: |
-| ![Spider-Punk em combate sob a linha elevada](./combate.jpg) | ![Spider-Punk no ar entre prédios, com a viseira iluminada](./viseira-noturna.jpg) |
+<div align="center">
+  <img src="./cutscene-metro.jpg" alt="Spider-Punk 2099 no metrô, ao lado de um passageiro lendo o Clarim Diário" width="100%" />
+  <p><sub><strong>Cutscene no metrô</strong></sub></p>
+</div>
 
-### Cutscene no metrô
-
-![Spider-Punk 2099 no metrô, ao lado de um passageiro lendo o Clarim Diário](./cutscene-metro.jpg)
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./combate.jpg" alt="Spider-Punk em combate sob a linha elevada" />
+      <br /><sub><strong>Combate sob a linha elevada</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./viseira-noturna.jpg" alt="Spider-Punk no ar entre prédios, com a viseira iluminada" />
+      <br /><sub><strong>Viseira à noite</strong></sub>
+    </td>
+  </tr>
+</table>
 
 ## Bancada do Blender
 
